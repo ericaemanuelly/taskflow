@@ -56,7 +56,7 @@ function App() {
     <main className="container">
       <header>
         <h1>TaskFlow</h1>
-        <p>Organize suas tarefas e acompanhe seu progresso.</p>
+        <p>Organize suas tarefas e blablabla.</p>
       </header>
 
       <section className="painel">
